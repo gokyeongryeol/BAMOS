@@ -1,4 +1,4 @@
-"""View-selection rule of BAMOS (Bayesian Active Mask-based Object Search): q_{t+1} = argmax_q I(Z;X) (spec 9).
+"""View-selection rule of BAMOS (Bayesian Active Miss-aware Object Search): q_{t+1} = argmax_q I(Z;X) (spec 9).
 Ties within tie_tolerance are broken by lower path cost, then lower pose id; path cost is never added to the
 utility."""
 from __future__ import annotations
@@ -12,7 +12,7 @@ from bamos.planning.scorer import ScoreBatch
 
 
 def method_flags(method_id: str) -> dict:
-    """The one method this build implements: `bamos` — Bayesian Active Mask-based Object Search.
+    """The one method this build implements: `bamos` — Bayesian Active Miss-aware Object Search.
 
     A joint (location, size) belief carries the target; the scene geometry is not modelled. A detection is read as two things at once: the event itself, through a likelihood r driven by the
     hypothesis' apparent area, and the mask's centroid, through an isotropic kappa centred beta s towards

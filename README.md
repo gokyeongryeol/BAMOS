@@ -1,4 +1,4 @@
-# BAMOS — Bayesian Active Mask-based Object Search
+# BAMOS — Bayesian Active Miss-aware Object Search
 
 BAMOS searches for an object with an explicit posterior over the target's location and size, updated from detections
 and non-detections; each view maximizes the mutual information between the detection event and the target. The code

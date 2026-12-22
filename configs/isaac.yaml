@@ -1,4 +1,4 @@
-# BAMOS (Bayesian Active Mask-based Object Search) on the Isaac Sim benchmark. Single source of truth for runs and renders.
+# BAMOS (Bayesian Active Miss-aware Object Search) on the Isaac Sim benchmark. Single source of truth for runs and renders.
 experiment: {include_robot_start_view: true, additional_robot_view_budget: 60, forbid_exact_revisit: true,
   device: 'cuda:0', dtype: float64}
 environment:
